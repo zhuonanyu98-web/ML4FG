@@ -1,0 +1,6 @@
+cell-gears                            0.1.2
+numpy                                 2.4.6
+pandas                                2.2.3
+scanpy                                1.12
+torch                                 2.14.1+cu130
+torch-geometric                       2.8.1

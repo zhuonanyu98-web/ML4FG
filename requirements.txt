@@ -1,0 +1,13 @@
+# Versions recorded for the retraining runs (Google Colab, T4 GPU, CUDA 13.0 build of PyTorch).
+# Versions of the earlier runs were not recorded.
+# Install cell-gears separately so that pip does not replace the GPU build of PyTorch:
+#   pip install -r requirements.txt && pip install --no-deps cell-gears==0.1.2
+torch==2.14.1
+torch-geometric==2.8.1
+numpy==2.4.6
+pandas==2.2.3
+scanpy==1.12
+dcor
+scipy
+scikit-learn
+matplotlib

@@ -1,0 +1,365 @@
+Found local copy...
+Found local copy...
+These perturbations are not in the GO graph and their perturbation can thus not be predicted
+['RHOXF2BB+ctrl' 'LYL1+IER5L' 'ctrl+IER5L' 'KIAA1804+ctrl' 'IER5L+ctrl'
+ 'RHOXF2BB+ZBTB25' 'RHOXF2BB+SET']
+Local copy of pyg dataset is detected. Loading...
+Done!
+Local copy of split is detected. Loading...
+Simulation split test composition:
+combo_seen0:12
+combo_seen1:52
+combo_seen2:16
+unseen_single:37
+Done!
+Creating dataloaders....
+Done!
+Found local copy...
+here1
+gears_seed2 params 2307551
+gears_seed2 ep1 step0/1594 loss 0.4201 0s
+gears_seed2 ep1 step100/1594 loss 0.4760 2s
+gears_seed2 ep1 step200/1594 loss 0.5023 5s
+gears_seed2 ep1 step300/1594 loss 0.4918 7s
+gears_seed2 ep1 step400/1594 loss 0.4276 9s
+gears_seed2 ep1 step500/1594 loss 0.4526 11s
+gears_seed2 ep1 step600/1594 loss 0.4418 13s
+gears_seed2 ep1 step700/1594 loss 0.4201 15s
+gears_seed2 ep1 step800/1594 loss 0.4851 17s
+gears_seed2 ep1 step900/1594 loss 0.4890 20s
+gears_seed2 ep1 step1000/1594 loss 0.4261 22s
+gears_seed2 ep1 step1100/1594 loss 0.4499 24s
+gears_seed2 ep1 step1200/1594 loss 0.4595 26s
+gears_seed2 ep1 step1300/1594 loss 0.6741 28s
+gears_seed2 ep1 step1400/1594 loss 0.4417 30s
+gears_seed2 ep1 step1500/1594 loss 0.5135 32s
+gears_seed2 EPOCH 1 train_loss 0.4761 val_mse 0.0079 val_mse_de 0.1685 (35s)
+gears_seed2 ep2 step0/1594 loss 0.4571 0s
+gears_seed2 ep2 step100/1594 loss 0.4637 2s
+gears_seed2 ep2 step200/1594 loss 0.4712 4s
+gears_seed2 ep2 step300/1594 loss 0.4774 6s
+gears_seed2 ep2 step400/1594 loss 0.4738 9s
+gears_seed2 ep2 step500/1594 loss 0.5605 11s
+gears_seed2 ep2 step600/1594 loss 0.4771 13s
+gears_seed2 ep2 step700/1594 loss 0.5260 15s
+gears_seed2 ep2 step800/1594 loss 0.5006 17s
+gears_seed2 ep2 step900/1594 loss 0.4810 19s
+gears_seed2 ep2 step1000/1594 loss 0.4899 21s
+gears_seed2 ep2 step1100/1594 loss 0.4749 23s
+gears_seed2 ep2 step1200/1594 loss 0.5589 26s
+gears_seed2 ep2 step1300/1594 loss 0.4454 28s
+gears_seed2 ep2 step1400/1594 loss 0.4278 30s
+gears_seed2 ep2 step1500/1594 loss 0.5326 32s
+gears_seed2 EPOCH 2 train_loss 0.4870 val_mse 0.0066 val_mse_de 0.1559 (35s)
+gears_seed2 ep3 step0/1594 loss 0.4749 0s
+gears_seed2 ep3 step100/1594 loss 0.4661 2s
+gears_seed2 ep3 step200/1594 loss 0.5074 4s
+gears_seed2 ep3 step300/1594 loss 0.5154 6s
+gears_seed2 ep3 step400/1594 loss 0.4792 8s
+gears_seed2 ep3 step500/1594 loss 0.5046 11s
+gears_seed2 ep3 step600/1594 loss 0.4391 13s
+gears_seed2 ep3 step700/1594 loss 0.4973 15s
+gears_seed2 ep3 step800/1594 loss 0.4702 17s
+gears_seed2 ep3 step900/1594 loss 0.6051 19s
+gears_seed2 ep3 step1000/1594 loss 0.4691 21s
+gears_seed2 ep3 step1100/1594 loss 0.4440 23s
+gears_seed2 ep3 step1200/1594 loss 0.5391 25s
+gears_seed2 ep3 step1300/1594 loss 0.4728 27s
+gears_seed2 ep3 step1400/1594 loss 0.5587 29s
+gears_seed2 ep3 step1500/1594 loss 0.4687 32s
+gears_seed2 EPOCH 3 train_loss 0.4948 val_mse 0.0048 val_mse_de 0.1302 (34s)
+gears_seed2 ep4 step0/1594 loss 0.4756 0s
+gears_seed2 ep4 step100/1594 loss 0.5049 2s
+gears_seed2 ep4 step200/1594 loss 0.4842 4s
+gears_seed2 ep4 step300/1594 loss 0.5150 6s
+gears_seed2 ep4 step400/1594 loss 0.5119 8s
+gears_seed2 ep4 step500/1594 loss 0.4981 10s
+gears_seed2 ep4 step600/1594 loss 0.5933 13s
+gears_seed2 ep4 step700/1594 loss 0.4318 15s
+gears_seed2 ep4 step800/1594 loss 0.4493 17s
+gears_seed2 ep4 step900/1594 loss 0.4544 19s
+gears_seed2 ep4 step1000/1594 loss 0.5005 21s
+gears_seed2 ep4 step1100/1594 loss 0.5002 23s
+gears_seed2 ep4 step1200/1594 loss 0.5128 25s
+gears_seed2 ep4 step1300/1594 loss 0.4940 27s
+gears_seed2 ep4 step1400/1594 loss 0.5037 29s
+gears_seed2 ep4 step1500/1594 loss 0.4723 32s
+gears_seed2 EPOCH 4 train_loss 0.4993 val_mse 0.0052 val_mse_de 0.1131 (34s)
+gears_seed2 ep5 step0/1594 loss 0.5142 0s
+gears_seed2 ep5 step100/1594 loss 0.4581 2s
+gears_seed2 ep5 step200/1594 loss 0.4889 4s
+gears_seed2 ep5 step300/1594 loss 0.4263 6s
+gears_seed2 ep5 step400/1594 loss 0.5792 8s
+gears_seed2 ep5 step500/1594 loss 0.4858 11s
+gears_seed2 ep5 step600/1594 loss 0.4890 13s
+gears_seed2 ep5 step700/1594 loss 0.5297 15s
+gears_seed2 ep5 step800/1594 loss 0.4909 17s
+gears_seed2 ep5 step900/1594 loss 0.5970 19s
+gears_seed2 ep5 step1000/1594 loss 0.4430 21s
+gears_seed2 ep5 step1100/1594 loss 0.5968 23s
+gears_seed2 ep5 step1200/1594 loss 0.5357 26s
+gears_seed2 ep5 step1300/1594 loss 0.5264 28s
+gears_seed2 ep5 step1400/1594 loss 0.4730 30s
+gears_seed2 ep5 step1500/1594 loss 0.5669 32s
+gears_seed2 EPOCH 5 train_loss 0.5034 val_mse 0.0045 val_mse_de 0.1091 (35s)
+gears_seed2 ep6 step0/1594 loss 0.5204 0s
+gears_seed2 ep6 step100/1594 loss 0.5441 2s
+gears_seed2 ep6 step200/1594 loss 0.6075 4s
+gears_seed2 ep6 step300/1594 loss 0.4558 7s
+gears_seed2 ep6 step400/1594 loss 0.5260 9s
+gears_seed2 ep6 step500/1594 loss 0.4934 11s
+gears_seed2 ep6 step600/1594 loss 0.4487 13s
+gears_seed2 ep6 step700/1594 loss 0.4850 15s
+gears_seed2 ep6 step800/1594 loss 0.4717 17s
+gears_seed2 ep6 step900/1594 loss 0.5424 19s
+gears_seed2 ep6 step1000/1594 loss 0.5307 21s
+gears_seed2 ep6 step1100/1594 loss 0.4619 24s
+gears_seed2 ep6 step1200/1594 loss 0.4590 26s
+gears_seed2 ep6 step1300/1594 loss 0.4639 28s
+gears_seed2 ep6 step1400/1594 loss 0.5198 30s
+gears_seed2 ep6 step1500/1594 loss 0.4880 32s
+gears_seed2 EPOCH 6 train_loss 0.5044 val_mse 0.0046 val_mse_de 0.1067 (35s)
+gears_seed2 ep7 step0/1594 loss 0.4734 0s
+gears_seed2 ep7 step100/1594 loss 0.5642 2s
+gears_seed2 ep7 step200/1594 loss 0.4912 4s
+gears_seed2 ep7 step300/1594 loss 0.5618 6s
+gears_seed2 ep7 step400/1594 loss 0.5546 9s
+gears_seed2 ep7 step500/1594 loss 0.4738 11s
+gears_seed2 ep7 step600/1594 loss 0.5491 13s
+gears_seed2 ep7 step700/1594 loss 0.4879 15s
+gears_seed2 ep7 step800/1594 loss 0.5231 17s
+gears_seed2 ep7 step900/1594 loss 0.4718 19s
+gears_seed2 ep7 step1000/1594 loss 0.5064 21s
+gears_seed2 ep7 step1100/1594 loss 0.4949 23s
+gears_seed2 ep7 step1200/1594 loss 0.5627 26s
+gears_seed2 ep7 step1300/1594 loss 0.5676 28s
+gears_seed2 ep7 step1400/1594 loss 0.4982 30s
+gears_seed2 ep7 step1500/1594 loss 0.5178 32s
+gears_seed2 EPOCH 7 train_loss 0.5065 val_mse 0.0046 val_mse_de 0.1071 (35s)
+gears_seed2 ep8 step0/1594 loss 0.5220 0s
+gears_seed2 ep8 step100/1594 loss 0.4790 2s
+gears_seed2 ep8 step200/1594 loss 0.5202 4s
+gears_seed2 ep8 step300/1594 loss 0.5320 7s
+gears_seed2 ep8 step400/1594 loss 0.5427 9s
+gears_seed2 ep8 step500/1594 loss 0.4258 11s
+gears_seed2 ep8 step600/1594 loss 0.5048 13s
+gears_seed2 ep8 step700/1594 loss 0.4550 15s
+gears_seed2 ep8 step800/1594 loss 0.5346 17s
+gears_seed2 ep8 step900/1594 loss 0.6021 19s
+gears_seed2 ep8 step1000/1594 loss 0.4608 21s
+gears_seed2 ep8 step1100/1594 loss 0.4753 23s
+gears_seed2 ep8 step1200/1594 loss 0.4801 26s
+gears_seed2 ep8 step1300/1594 loss 0.5690 28s
+gears_seed2 ep8 step1400/1594 loss 0.4716 30s
+gears_seed2 ep8 step1500/1594 loss 0.5229 32s
+gears_seed2 EPOCH 8 train_loss 0.5069 val_mse 0.0046 val_mse_de 0.1051 (35s)
+gears_seed2 ep9 step0/1594 loss 0.4036 0s
+gears_seed2 ep9 step100/1594 loss 0.4815 2s
+gears_seed2 ep9 step200/1594 loss 0.5183 4s
+gears_seed2 ep9 step300/1594 loss 0.4633 6s
+gears_seed2 ep9 step400/1594 loss 0.4636 8s
+gears_seed2 ep9 step500/1594 loss 0.5033 11s
+gears_seed2 ep9 step600/1594 loss 0.4505 13s
+gears_seed2 ep9 step700/1594 loss 0.4844 15s
+gears_seed2 ep9 step800/1594 loss 0.6389 17s
+gears_seed2 ep9 step900/1594 loss 0.5759 19s
+gears_seed2 ep9 step1000/1594 loss 0.5097 21s
+gears_seed2 ep9 step1100/1594 loss 0.5391 24s
+gears_seed2 ep9 step1200/1594 loss 0.5469 26s
+gears_seed2 ep9 step1300/1594 loss 0.4703 28s
+gears_seed2 ep9 step1400/1594 loss 0.5195 30s
+gears_seed2 ep9 step1500/1594 loss 0.5890 32s
+gears_seed2 EPOCH 9 train_loss 0.5074 val_mse 0.0046 val_mse_de 0.1065 (35s)
+gears_seed2 ep10 step0/1594 loss 0.5848 0s
+gears_seed2 ep10 step100/1594 loss 0.5458 2s
+gears_seed2 ep10 step200/1594 loss 0.4642 4s
+gears_seed2 ep10 step300/1594 loss 0.5290 6s
+gears_seed2 ep10 step400/1594 loss 0.4832 8s
+gears_seed2 ep10 step500/1594 loss 0.4768 11s
+gears_seed2 ep10 step600/1594 loss 0.5462 13s
+gears_seed2 ep10 step700/1594 loss 0.5122 15s
+gears_seed2 ep10 step800/1594 loss 0.4784 17s
+gears_seed2 ep10 step900/1594 loss 0.5435 19s
+gears_seed2 ep10 step1000/1594 loss 0.5401 21s
+gears_seed2 ep10 step1100/1594 loss 0.5555 23s
+gears_seed2 ep10 step1200/1594 loss 0.5282 25s
+gears_seed2 ep10 step1300/1594 loss 0.5348 27s
+gears_seed2 ep10 step1400/1594 loss 0.4801 29s
+gears_seed2 ep10 step1500/1594 loss 0.5641 32s
+gears_seed2 EPOCH 10 train_loss 0.5073 val_mse 0.0045 val_mse_de 0.1082 (34s)
+gears_seed2 ep11 step0/1594 loss 0.4672 0s
+gears_seed2 ep11 step100/1594 loss 0.5666 2s
+gears_seed2 ep11 step200/1594 loss 0.5075 4s
+gears_seed2 ep11 step300/1594 loss 0.5039 6s
+gears_seed2 ep11 step400/1594 loss 0.4921 9s
+gears_seed2 ep11 step500/1594 loss 0.5463 11s
+gears_seed2 ep11 step600/1594 loss 0.6003 13s
+gears_seed2 ep11 step700/1594 loss 0.4719 15s
+gears_seed2 ep11 step800/1594 loss 0.5793 17s
+gears_seed2 ep11 step900/1594 loss 0.5036 19s
+gears_seed2 ep11 step1000/1594 loss 0.4605 21s
+gears_seed2 ep11 step1100/1594 loss 0.5142 23s
+gears_seed2 ep11 step1200/1594 loss 0.5167 26s
+gears_seed2 ep11 step1300/1594 loss 0.4751 28s
+gears_seed2 ep11 step1400/1594 loss 0.4974 30s
+gears_seed2 ep11 step1500/1594 loss 0.5100 32s
+gears_seed2 EPOCH 11 train_loss 0.5078 val_mse 0.0046 val_mse_de 0.1063 (35s)
+gears_seed2 ep12 step0/1594 loss 0.5008 0s
+gears_seed2 ep12 step100/1594 loss 0.5193 2s
+gears_seed2 ep12 step200/1594 loss 0.4739 4s
+gears_seed2 ep12 step300/1594 loss 0.4927 6s
+gears_seed2 ep12 step400/1594 loss 0.4828 8s
+gears_seed2 ep12 step500/1594 loss 0.4440 11s
+gears_seed2 ep12 step600/1594 loss 0.5118 13s
+gears_seed2 ep12 step700/1594 loss 0.4751 15s
+gears_seed2 ep12 step800/1594 loss 0.4457 17s
+gears_seed2 ep12 step900/1594 loss 0.4555 19s
+gears_seed2 ep12 step1000/1594 loss 0.4996 21s
+gears_seed2 ep12 step1100/1594 loss 0.5788 23s
+gears_seed2 ep12 step1200/1594 loss 0.4860 25s
+gears_seed2 ep12 step1300/1594 loss 0.4797 27s
+gears_seed2 ep12 step1400/1594 loss 0.5377 29s
+gears_seed2 ep12 step1500/1594 loss 0.4816 31s
+gears_seed2 EPOCH 12 train_loss 0.5075 val_mse 0.0046 val_mse_de 0.1057 (34s)
+gears_seed2 ep13 step0/1594 loss 0.5134 0s
+gears_seed2 ep13 step100/1594 loss 0.4775 2s
+gears_seed2 ep13 step200/1594 loss 0.5342 4s
+gears_seed2 ep13 step300/1594 loss 0.4817 6s
+gears_seed2 ep13 step400/1594 loss 0.5393 8s
+gears_seed2 ep13 step500/1594 loss 0.5000 10s
+gears_seed2 ep13 step600/1594 loss 0.4542 13s
+gears_seed2 ep13 step700/1594 loss 0.4400 15s
+gears_seed2 ep13 step800/1594 loss 0.5498 17s
+gears_seed2 ep13 step900/1594 loss 0.5626 19s
+gears_seed2 ep13 step1000/1594 loss 0.4944 21s
+gears_seed2 ep13 step1100/1594 loss 0.5092 23s
+gears_seed2 ep13 step1200/1594 loss 0.5227 25s
+gears_seed2 ep13 step1300/1594 loss 0.5169 27s
+gears_seed2 ep13 step1400/1594 loss 0.5420 29s
+gears_seed2 ep13 step1500/1594 loss 0.4982 31s
+gears_seed2 EPOCH 13 train_loss 0.5077 val_mse 0.0045 val_mse_de 0.1071 (34s)
+gears_seed2 ep14 step0/1594 loss 0.4861 0s
+gears_seed2 ep14 step100/1594 loss 0.4782 2s
+gears_seed2 ep14 step200/1594 loss 0.5972 4s
+gears_seed2 ep14 step300/1594 loss 0.5093 7s
+gears_seed2 ep14 step400/1594 loss 0.5436 9s
+gears_seed2 ep14 step500/1594 loss 0.5065 11s
+gears_seed2 ep14 step600/1594 loss 0.5186 13s
+gears_seed2 ep14 step700/1594 loss 0.4441 15s
+gears_seed2 ep14 step800/1594 loss 0.5901 17s
+gears_seed2 ep14 step900/1594 loss 0.5439 19s
+gears_seed2 ep14 step1000/1594 loss 0.4847 22s
+gears_seed2 ep14 step1100/1594 loss 0.4579 24s
+gears_seed2 ep14 step1200/1594 loss 0.5224 26s
+gears_seed2 ep14 step1300/1594 loss 0.6760 28s
+gears_seed2 ep14 step1400/1594 loss 0.4238 30s
+gears_seed2 ep14 step1500/1594 loss 0.5103 33s
+gears_seed2 EPOCH 14 train_loss 0.5078 val_mse 0.0046 val_mse_de 0.1062 (35s)
+gears_seed2 ep15 step0/1594 loss 0.5061 0s
+gears_seed2 ep15 step100/1594 loss 0.4740 2s
+gears_seed2 ep15 step200/1594 loss 0.5509 4s
+gears_seed2 ep15 step300/1594 loss 0.5441 6s
+gears_seed2 ep15 step400/1594 loss 0.4665 8s
+gears_seed2 ep15 step500/1594 loss 0.4502 11s
+gears_seed2 ep15 step600/1594 loss 0.5614 13s
+gears_seed2 ep15 step700/1594 loss 0.4708 15s
+gears_seed2 ep15 step800/1594 loss 0.5351 17s
+gears_seed2 ep15 step900/1594 loss 0.5338 19s
+gears_seed2 ep15 step1000/1594 loss 0.4854 21s
+gears_seed2 ep15 step1100/1594 loss 0.4871 23s
+gears_seed2 ep15 step1200/1594 loss 0.4598 25s
+gears_seed2 ep15 step1300/1594 loss 0.4635 28s
+gears_seed2 ep15 step1400/1594 loss 0.4720 30s
+gears_seed2 ep15 step1500/1594 loss 0.5191 32s
+gears_seed2 EPOCH 15 train_loss 0.5077 val_mse 0.0046 val_mse_de 0.1041 (35s)
+gears_seed2 ep16 step0/1594 loss 0.5110 0s
+gears_seed2 ep16 step100/1594 loss 0.5124 2s
+gears_seed2 ep16 step200/1594 loss 0.5276 4s
+gears_seed2 ep16 step300/1594 loss 0.4532 6s
+gears_seed2 ep16 step400/1594 loss 0.5339 8s
+gears_seed2 ep16 step500/1594 loss 0.4760 11s
+gears_seed2 ep16 step600/1594 loss 0.4639 13s
+gears_seed2 ep16 step700/1594 loss 0.6603 15s
+gears_seed2 ep16 step800/1594 loss 0.4776 17s
+gears_seed2 ep16 step900/1594 loss 0.4258 19s
+gears_seed2 ep16 step1000/1594 loss 0.5675 21s
+gears_seed2 ep16 step1100/1594 loss 0.5837 23s
+gears_seed2 ep16 step1200/1594 loss 0.5197 25s
+gears_seed2 ep16 step1300/1594 loss 0.4515 27s
+gears_seed2 ep16 step1400/1594 loss 0.5132 29s
+gears_seed2 ep16 step1500/1594 loss 0.4868 32s
+gears_seed2 EPOCH 16 train_loss 0.5079 val_mse 0.0045 val_mse_de 0.1114 (34s)
+gears_seed2 ep17 step0/1594 loss 0.5332 0s
+gears_seed2 ep17 step100/1594 loss 0.5091 2s
+gears_seed2 ep17 step200/1594 loss 0.4996 4s
+gears_seed2 ep17 step300/1594 loss 0.4633 6s
+gears_seed2 ep17 step400/1594 loss 0.5090 8s
+gears_seed2 ep17 step500/1594 loss 0.5016 11s
+gears_seed2 ep17 step600/1594 loss 0.5070 13s
+gears_seed2 ep17 step700/1594 loss 0.6472 15s
+gears_seed2 ep17 step800/1594 loss 0.5931 17s
+gears_seed2 ep17 step900/1594 loss 0.5002 19s
+gears_seed2 ep17 step1000/1594 loss 0.5347 21s
+gears_seed2 ep17 step1100/1594 loss 0.5201 23s
+gears_seed2 ep17 step1200/1594 loss 0.5531 26s
+gears_seed2 ep17 step1300/1594 loss 0.5079 28s
+gears_seed2 ep17 step1400/1594 loss 0.5141 30s
+gears_seed2 ep17 step1500/1594 loss 0.4937 32s
+gears_seed2 EPOCH 17 train_loss 0.5076 val_mse 0.0046 val_mse_de 0.1054 (35s)
+gears_seed2 ep18 step0/1594 loss 0.4577 0s
+gears_seed2 ep18 step100/1594 loss 0.6007 2s
+gears_seed2 ep18 step200/1594 loss 0.5115 4s
+gears_seed2 ep18 step300/1594 loss 0.4846 7s
+gears_seed2 ep18 step400/1594 loss 0.4662 9s
+gears_seed2 ep18 step500/1594 loss 0.5025 11s
+gears_seed2 ep18 step600/1594 loss 0.4737 13s
+gears_seed2 ep18 step700/1594 loss 0.5878 15s
+gears_seed2 ep18 step800/1594 loss 0.4995 17s
+gears_seed2 ep18 step900/1594 loss 0.4913 19s
+gears_seed2 ep18 step1000/1594 loss 0.5462 21s
+gears_seed2 ep18 step1100/1594 loss 0.5189 23s
+gears_seed2 ep18 step1200/1594 loss 0.5441 25s
+gears_seed2 ep18 step1300/1594 loss 0.4997 28s
+gears_seed2 ep18 step1400/1594 loss 0.4796 30s
+gears_seed2 ep18 step1500/1594 loss 0.4909 32s
+gears_seed2 EPOCH 18 train_loss 0.5078 val_mse 0.0046 val_mse_de 0.1059 (35s)
+gears_seed2 ep19 step0/1594 loss 0.4799 0s
+gears_seed2 ep19 step100/1594 loss 0.4664 2s
+gears_seed2 ep19 step200/1594 loss 0.5646 4s
+gears_seed2 ep19 step300/1594 loss 0.4710 7s
+gears_seed2 ep19 step400/1594 loss 0.4721 9s
+gears_seed2 ep19 step500/1594 loss 0.5350 11s
+gears_seed2 ep19 step600/1594 loss 0.4628 13s
+gears_seed2 ep19 step700/1594 loss 0.5165 15s
+gears_seed2 ep19 step800/1594 loss 0.5406 17s
+gears_seed2 ep19 step900/1594 loss 0.5372 20s
+gears_seed2 ep19 step1000/1594 loss 0.5530 22s
+gears_seed2 ep19 step1100/1594 loss 0.5768 24s
+gears_seed2 ep19 step1200/1594 loss 0.5139 26s
+gears_seed2 ep19 step1300/1594 loss 0.4981 28s
+gears_seed2 ep19 step1400/1594 loss 0.4420 30s
+gears_seed2 ep19 step1500/1594 loss 0.4514 32s
+gears_seed2 EPOCH 19 train_loss 0.5080 val_mse 0.0045 val_mse_de 0.1075 (35s)
+gears_seed2 ep20 step0/1594 loss 0.5063 0s
+gears_seed2 ep20 step100/1594 loss 0.4906 2s
+gears_seed2 ep20 step200/1594 loss 0.4733 4s
+gears_seed2 ep20 step300/1594 loss 0.5217 7s
+gears_seed2 ep20 step400/1594 loss 0.4287 9s
+gears_seed2 ep20 step500/1594 loss 0.5045 11s
+gears_seed2 ep20 step600/1594 loss 0.4786 13s
+gears_seed2 ep20 step700/1594 loss 0.4951 15s
+gears_seed2 ep20 step800/1594 loss 0.5470 17s
+gears_seed2 ep20 step900/1594 loss 0.4602 19s
+gears_seed2 ep20 step1000/1594 loss 0.4627 21s
+gears_seed2 ep20 step1100/1594 loss 0.5207 24s
+gears_seed2 ep20 step1200/1594 loss 0.4686 26s
+gears_seed2 ep20 step1300/1594 loss 0.5187 28s
+gears_seed2 ep20 step1400/1594 loss 0.4603 30s
+gears_seed2 ep20 step1500/1594 loss 0.4671 32s
+gears_seed2 EPOCH 20 train_loss 0.5073 val_mse 0.0046 val_mse_de 0.1071 (35s)
+             mse_de20  mse_nonadd20  dpearson_de20  dpearson_all
+subgroup                                                        
+combo_seen0    0.5180        0.3299         0.5695        0.4117
+combo_seen1    0.2583        0.1466         0.7840        0.6045
+combo_seen2    0.1095        0.0667         0.8996        0.7095
+DONE gears_seed2

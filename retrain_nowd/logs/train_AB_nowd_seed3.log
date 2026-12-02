@@ -1,0 +1,386 @@
+Found local copy...
+Found local copy...
+These perturbations are not in the GO graph and their perturbation can thus not be predicted
+['RHOXF2BB+ctrl' 'LYL1+IER5L' 'ctrl+IER5L' 'KIAA1804+ctrl' 'IER5L+ctrl'
+ 'RHOXF2BB+ZBTB25' 'RHOXF2BB+SET']
+Local copy of pyg dataset is detected. Loading...
+Done!
+here1
+Local copy of split is detected. Loading...
+Simulation split test composition:
+combo_seen0:4
+combo_seen1:51
+combo_seen2:19
+unseen_single:35
+Done!
+Creating dataloaders....
+Done!
+Found local copy...
+observed single shifts available for 68 of 9853 perts
+AB_nowd_seed3 params 2358047
+AB_nowd_seed3 ep1 step0/1503 loss 0.4126 2s
+AB_nowd_seed3 ep1 step100/1503 loss 0.4442 10s
+AB_nowd_seed3 ep1 step200/1503 loss 0.5426 17s
+AB_nowd_seed3 ep1 step300/1503 loss 0.4810 24s
+AB_nowd_seed3 ep1 step400/1503 loss 0.5814 32s
+AB_nowd_seed3 ep1 step500/1503 loss 0.5296 39s
+AB_nowd_seed3 ep1 step600/1503 loss 0.4549 47s
+AB_nowd_seed3 ep1 step700/1503 loss 0.5161 54s
+AB_nowd_seed3 ep1 step800/1503 loss 0.5376 61s
+AB_nowd_seed3 ep1 step900/1503 loss 0.4489 69s
+AB_nowd_seed3 ep1 step1000/1503 loss 0.4025 76s
+AB_nowd_seed3 ep1 step1100/1503 loss 0.4919 83s
+AB_nowd_seed3 ep1 step1200/1503 loss 0.5352 91s
+AB_nowd_seed3 ep1 step1300/1503 loss 0.5291 98s
+AB_nowd_seed3 ep1 step1400/1503 loss 0.4533 105s
+AB_nowd_seed3 ep1 step1500/1503 loss 0.4709 113s
+AB_nowd_seed3 EPOCH 1 train_loss 0.4930 val_mse 0.0070 val_mse_de 0.1309 (124s)
+AB_nowd_seed3 EPOCH 1 attention projection norms (q, k, v): sab 8.51e+00 7.72e+00 5.57e+00 | pma 1.13e+01 8.87e+00 5.90e+00
+AB_nowd_seed3 ep2 step0/1503 loss 0.4875 0s
+AB_nowd_seed3 ep2 step100/1503 loss 0.4535 7s
+AB_nowd_seed3 ep2 step200/1503 loss 0.4860 15s
+AB_nowd_seed3 ep2 step300/1503 loss 0.5374 22s
+AB_nowd_seed3 ep2 step400/1503 loss 0.4882 30s
+AB_nowd_seed3 ep2 step500/1503 loss 0.4903 37s
+AB_nowd_seed3 ep2 step600/1503 loss 0.4064 45s
+AB_nowd_seed3 ep2 step700/1503 loss 0.5161 52s
+AB_nowd_seed3 ep2 step800/1503 loss 0.5291 59s
+AB_nowd_seed3 ep2 step900/1503 loss 0.5739 67s
+AB_nowd_seed3 ep2 step1000/1503 loss 0.4744 74s
+AB_nowd_seed3 ep2 step1100/1503 loss 0.4672 82s
+AB_nowd_seed3 ep2 step1200/1503 loss 0.4708 89s
+AB_nowd_seed3 ep2 step1300/1503 loss 0.4835 97s
+AB_nowd_seed3 ep2 step1400/1503 loss 0.4932 104s
+AB_nowd_seed3 ep2 step1500/1503 loss 0.5062 111s
+AB_nowd_seed3 EPOCH 2 train_loss 0.5022 val_mse 0.0094 val_mse_de 0.2274 (123s)
+AB_nowd_seed3 EPOCH 2 attention projection norms (q, k, v): sab 8.03e+00 7.44e+00 5.57e+00 | pma 1.23e+01 9.34e+00 5.96e+00
+AB_nowd_seed3 ep3 step0/1503 loss 0.4477 0s
+AB_nowd_seed3 ep3 step100/1503 loss 0.5595 7s
+AB_nowd_seed3 ep3 step200/1503 loss 0.5160 15s
+AB_nowd_seed3 ep3 step300/1503 loss 0.4372 22s
+AB_nowd_seed3 ep3 step400/1503 loss 0.4288 30s
+AB_nowd_seed3 ep3 step500/1503 loss 0.5155 37s
+AB_nowd_seed3 ep3 step600/1503 loss 0.5424 45s
+AB_nowd_seed3 ep3 step700/1503 loss 0.5520 52s
+AB_nowd_seed3 ep3 step800/1503 loss 0.5765 59s
+AB_nowd_seed3 ep3 step900/1503 loss 0.5188 67s
+AB_nowd_seed3 ep3 step1000/1503 loss 0.5091 74s
+AB_nowd_seed3 ep3 step1100/1503 loss 0.4699 82s
+AB_nowd_seed3 ep3 step1200/1503 loss 0.4938 89s
+AB_nowd_seed3 ep3 step1300/1503 loss 0.4922 97s
+AB_nowd_seed3 ep3 step1400/1503 loss 0.5366 104s
+AB_nowd_seed3 ep3 step1500/1503 loss 0.5198 111s
+AB_nowd_seed3 EPOCH 3 train_loss 0.5093 val_mse 0.0047 val_mse_de 0.1128 (123s)
+AB_nowd_seed3 EPOCH 3 attention projection norms (q, k, v): sab 7.99e+00 7.44e+00 5.57e+00 | pma 1.31e+01 9.54e+00 5.98e+00
+AB_nowd_seed3 ep4 step0/1503 loss 0.5321 0s
+AB_nowd_seed3 ep4 step100/1503 loss 0.5294 8s
+AB_nowd_seed3 ep4 step200/1503 loss 0.6126 15s
+AB_nowd_seed3 ep4 step300/1503 loss 0.5134 22s
+AB_nowd_seed3 ep4 step400/1503 loss 0.4903 30s
+AB_nowd_seed3 ep4 step500/1503 loss 0.5084 37s
+AB_nowd_seed3 ep4 step600/1503 loss 0.4729 45s
+AB_nowd_seed3 ep4 step700/1503 loss 0.4673 52s
+AB_nowd_seed3 ep4 step800/1503 loss 0.5353 60s
+AB_nowd_seed3 ep4 step900/1503 loss 0.5367 67s
+AB_nowd_seed3 ep4 step1000/1503 loss 0.4945 74s
+AB_nowd_seed3 ep4 step1100/1503 loss 0.4805 82s
+AB_nowd_seed3 ep4 step1200/1503 loss 0.5164 89s
+AB_nowd_seed3 ep4 step1300/1503 loss 0.5467 97s
+AB_nowd_seed3 ep4 step1400/1503 loss 0.4819 104s
+AB_nowd_seed3 ep4 step1500/1503 loss 0.5449 112s
+AB_nowd_seed3 EPOCH 4 train_loss 0.5133 val_mse 0.0051 val_mse_de 0.1051 (123s)
+AB_nowd_seed3 EPOCH 4 attention projection norms (q, k, v): sab 7.96e+00 7.43e+00 5.57e+00 | pma 1.34e+01 9.61e+00 5.99e+00
+AB_nowd_seed3 ep5 step0/1503 loss 0.5031 0s
+AB_nowd_seed3 ep5 step100/1503 loss 0.5825 8s
+AB_nowd_seed3 ep5 step200/1503 loss 0.5143 15s
+AB_nowd_seed3 ep5 step300/1503 loss 0.6626 22s
+AB_nowd_seed3 ep5 step400/1503 loss 0.4868 30s
+AB_nowd_seed3 ep5 step500/1503 loss 0.5248 37s
+AB_nowd_seed3 ep5 step600/1503 loss 0.4739 45s
+AB_nowd_seed3 ep5 step700/1503 loss 0.5929 52s
+AB_nowd_seed3 ep5 step800/1503 loss 0.4711 59s
+AB_nowd_seed3 ep5 step900/1503 loss 0.5130 67s
+AB_nowd_seed3 ep5 step1000/1503 loss 0.4969 74s
+AB_nowd_seed3 ep5 step1100/1503 loss 0.5177 82s
+AB_nowd_seed3 ep5 step1200/1503 loss 0.4718 89s
+AB_nowd_seed3 ep5 step1300/1503 loss 0.4514 96s
+AB_nowd_seed3 ep5 step1400/1503 loss 0.5523 104s
+AB_nowd_seed3 ep5 step1500/1503 loss 0.5416 111s
+AB_nowd_seed3 EPOCH 5 train_loss 0.5172 val_mse 0.0055 val_mse_de 0.1215 (123s)
+AB_nowd_seed3 EPOCH 5 attention projection norms (q, k, v): sab 7.98e+00 7.45e+00 5.58e+00 | pma 1.34e+01 9.61e+00 6.00e+00
+AB_nowd_seed3 ep6 step0/1503 loss 0.5099 0s
+AB_nowd_seed3 ep6 step100/1503 loss 0.4740 8s
+AB_nowd_seed3 ep6 step200/1503 loss 0.4664 15s
+AB_nowd_seed3 ep6 step300/1503 loss 0.4693 22s
+AB_nowd_seed3 ep6 step400/1503 loss 0.5465 30s
+AB_nowd_seed3 ep6 step500/1503 loss 0.5587 37s
+AB_nowd_seed3 ep6 step600/1503 loss 0.5646 45s
+AB_nowd_seed3 ep6 step700/1503 loss 0.4538 52s
+AB_nowd_seed3 ep6 step800/1503 loss 0.5086 59s
+AB_nowd_seed3 ep6 step900/1503 loss 0.5340 67s
+AB_nowd_seed3 ep6 step1000/1503 loss 0.5112 74s
+AB_nowd_seed3 ep6 step1100/1503 loss 0.4958 82s
+AB_nowd_seed3 ep6 step1200/1503 loss 0.5429 89s
+AB_nowd_seed3 ep6 step1300/1503 loss 0.4708 97s
+AB_nowd_seed3 ep6 step1400/1503 loss 0.5364 104s
+AB_nowd_seed3 ep6 step1500/1503 loss 0.5359 111s
+AB_nowd_seed3 EPOCH 6 train_loss 0.5175 val_mse 0.0050 val_mse_de 0.1081 (123s)
+AB_nowd_seed3 EPOCH 6 attention projection norms (q, k, v): sab 7.99e+00 7.46e+00 5.58e+00 | pma 1.34e+01 9.62e+00 6.00e+00
+AB_nowd_seed3 ep7 step0/1503 loss 0.5006 0s
+AB_nowd_seed3 ep7 step100/1503 loss 0.5358 8s
+AB_nowd_seed3 ep7 step200/1503 loss 0.5330 15s
+AB_nowd_seed3 ep7 step300/1503 loss 0.5069 22s
+AB_nowd_seed3 ep7 step400/1503 loss 0.5342 30s
+AB_nowd_seed3 ep7 step500/1503 loss 0.4696 37s
+AB_nowd_seed3 ep7 step600/1503 loss 0.4788 45s
+AB_nowd_seed3 ep7 step700/1503 loss 0.5996 52s
+AB_nowd_seed3 ep7 step800/1503 loss 0.5126 59s
+AB_nowd_seed3 ep7 step900/1503 loss 0.5441 67s
+AB_nowd_seed3 ep7 step1000/1503 loss 0.5324 74s
+AB_nowd_seed3 ep7 step1100/1503 loss 0.4923 82s
+AB_nowd_seed3 ep7 step1200/1503 loss 0.5532 89s
+AB_nowd_seed3 ep7 step1300/1503 loss 0.6295 96s
+AB_nowd_seed3 ep7 step1400/1503 loss 0.4558 104s
+AB_nowd_seed3 ep7 step1500/1503 loss 0.5072 111s
+AB_nowd_seed3 EPOCH 7 train_loss 0.5189 val_mse 0.0045 val_mse_de 0.1063 (123s)
+AB_nowd_seed3 EPOCH 7 attention projection norms (q, k, v): sab 7.98e+00 7.45e+00 5.58e+00 | pma 1.34e+01 9.62e+00 6.00e+00
+AB_nowd_seed3 ep8 step0/1503 loss 0.5233 0s
+AB_nowd_seed3 ep8 step100/1503 loss 0.5153 7s
+AB_nowd_seed3 ep8 step200/1503 loss 0.5603 15s
+AB_nowd_seed3 ep8 step300/1503 loss 0.5567 22s
+AB_nowd_seed3 ep8 step400/1503 loss 0.5678 30s
+AB_nowd_seed3 ep8 step500/1503 loss 0.5070 37s
+AB_nowd_seed3 ep8 step600/1503 loss 0.4770 45s
+AB_nowd_seed3 ep8 step700/1503 loss 0.4774 52s
+AB_nowd_seed3 ep8 step800/1503 loss 0.4809 59s
+AB_nowd_seed3 ep8 step900/1503 loss 0.4524 67s
+AB_nowd_seed3 ep8 step1000/1503 loss 0.4882 74s
+AB_nowd_seed3 ep8 step1100/1503 loss 0.4559 81s
+AB_nowd_seed3 ep8 step1200/1503 loss 0.5160 89s
+AB_nowd_seed3 ep8 step1300/1503 loss 0.5217 96s
+AB_nowd_seed3 ep8 step1400/1503 loss 0.5382 104s
+AB_nowd_seed3 ep8 step1500/1503 loss 0.5181 111s
+AB_nowd_seed3 EPOCH 8 train_loss 0.5198 val_mse 0.0050 val_mse_de 0.1056 (123s)
+AB_nowd_seed3 EPOCH 8 attention projection norms (q, k, v): sab 7.98e+00 7.45e+00 5.58e+00 | pma 1.34e+01 9.62e+00 6.00e+00
+AB_nowd_seed3 ep9 step0/1503 loss 0.5105 0s
+AB_nowd_seed3 ep9 step100/1503 loss 0.5007 7s
+AB_nowd_seed3 ep9 step200/1503 loss 0.5599 15s
+AB_nowd_seed3 ep9 step300/1503 loss 0.5378 22s
+AB_nowd_seed3 ep9 step400/1503 loss 0.5638 30s
+AB_nowd_seed3 ep9 step500/1503 loss 0.4690 37s
+AB_nowd_seed3 ep9 step600/1503 loss 0.5856 44s
+AB_nowd_seed3 ep9 step700/1503 loss 0.5254 52s
+AB_nowd_seed3 ep9 step800/1503 loss 0.5274 59s
+AB_nowd_seed3 ep9 step900/1503 loss 0.5326 67s
+AB_nowd_seed3 ep9 step1000/1503 loss 0.4681 74s
+AB_nowd_seed3 ep9 step1100/1503 loss 0.4713 81s
+AB_nowd_seed3 ep9 step1200/1503 loss 0.4359 89s
+AB_nowd_seed3 ep9 step1300/1503 loss 0.5582 96s
+AB_nowd_seed3 ep9 step1400/1503 loss 0.4621 104s
+AB_nowd_seed3 ep9 step1500/1503 loss 0.4913 111s
+AB_nowd_seed3 EPOCH 9 train_loss 0.5192 val_mse 0.0048 val_mse_de 0.1067 (122s)
+AB_nowd_seed3 EPOCH 9 attention projection norms (q, k, v): sab 7.98e+00 7.45e+00 5.58e+00 | pma 1.34e+01 9.62e+00 6.00e+00
+AB_nowd_seed3 ep10 step0/1503 loss 0.6027 0s
+AB_nowd_seed3 ep10 step100/1503 loss 0.4941 7s
+AB_nowd_seed3 ep10 step200/1503 loss 0.5029 15s
+AB_nowd_seed3 ep10 step300/1503 loss 0.4541 22s
+AB_nowd_seed3 ep10 step400/1503 loss 0.4968 30s
+AB_nowd_seed3 ep10 step500/1503 loss 0.5466 37s
+AB_nowd_seed3 ep10 step600/1503 loss 0.5214 44s
+AB_nowd_seed3 ep10 step700/1503 loss 0.4595 52s
+AB_nowd_seed3 ep10 step800/1503 loss 0.5035 59s
+AB_nowd_seed3 ep10 step900/1503 loss 0.6068 67s
+AB_nowd_seed3 ep10 step1000/1503 loss 0.5137 74s
+AB_nowd_seed3 ep10 step1100/1503 loss 0.4933 81s
+AB_nowd_seed3 ep10 step1200/1503 loss 0.4961 89s
+AB_nowd_seed3 ep10 step1300/1503 loss 0.5071 96s
+AB_nowd_seed3 ep10 step1400/1503 loss 0.4413 104s
+AB_nowd_seed3 ep10 step1500/1503 loss 0.4877 111s
+AB_nowd_seed3 EPOCH 10 train_loss 0.5194 val_mse 0.0048 val_mse_de 0.1073 (123s)
+AB_nowd_seed3 EPOCH 10 attention projection norms (q, k, v): sab 7.98e+00 7.45e+00 5.58e+00 | pma 1.34e+01 9.62e+00 6.00e+00
+AB_nowd_seed3 ep11 step0/1503 loss 0.5109 0s
+AB_nowd_seed3 ep11 step100/1503 loss 0.4732 7s
+AB_nowd_seed3 ep11 step200/1503 loss 0.4657 15s
+AB_nowd_seed3 ep11 step300/1503 loss 0.5084 22s
+AB_nowd_seed3 ep11 step400/1503 loss 0.4704 30s
+AB_nowd_seed3 ep11 step500/1503 loss 0.4942 37s
+AB_nowd_seed3 ep11 step600/1503 loss 0.5026 45s
+AB_nowd_seed3 ep11 step700/1503 loss 0.4487 52s
+AB_nowd_seed3 ep11 step800/1503 loss 0.4951 59s
+AB_nowd_seed3 ep11 step900/1503 loss 0.5216 67s
+AB_nowd_seed3 ep11 step1000/1503 loss 0.4996 74s
+AB_nowd_seed3 ep11 step1100/1503 loss 0.5195 82s
+AB_nowd_seed3 ep11 step1200/1503 loss 0.5318 89s
+AB_nowd_seed3 ep11 step1300/1503 loss 0.5417 96s
+AB_nowd_seed3 ep11 step1400/1503 loss 0.5285 104s
+AB_nowd_seed3 ep11 step1500/1503 loss 0.4504 111s
+AB_nowd_seed3 EPOCH 11 train_loss 0.5196 val_mse 0.0044 val_mse_de 0.1066 (123s)
+AB_nowd_seed3 EPOCH 11 attention projection norms (q, k, v): sab 7.98e+00 7.45e+00 5.58e+00 | pma 1.34e+01 9.62e+00 6.00e+00
+AB_nowd_seed3 ep12 step0/1503 loss 0.4531 0s
+AB_nowd_seed3 ep12 step100/1503 loss 0.5747 7s
+AB_nowd_seed3 ep12 step200/1503 loss 0.5536 15s
+AB_nowd_seed3 ep12 step300/1503 loss 0.4725 22s
+AB_nowd_seed3 ep12 step400/1503 loss 0.4662 30s
+AB_nowd_seed3 ep12 step500/1503 loss 0.4750 37s
+AB_nowd_seed3 ep12 step600/1503 loss 0.5306 45s
+AB_nowd_seed3 ep12 step700/1503 loss 0.4949 52s
+AB_nowd_seed3 ep12 step800/1503 loss 0.5155 59s
+AB_nowd_seed3 ep12 step900/1503 loss 0.4784 67s
+AB_nowd_seed3 ep12 step1000/1503 loss 0.4910 74s
+AB_nowd_seed3 ep12 step1100/1503 loss 0.4272 81s
+AB_nowd_seed3 ep12 step1200/1503 loss 0.5220 89s
+AB_nowd_seed3 ep12 step1300/1503 loss 0.5387 96s
+AB_nowd_seed3 ep12 step1400/1503 loss 0.5982 104s
+AB_nowd_seed3 ep12 step1500/1503 loss 0.4692 111s
+AB_nowd_seed3 EPOCH 12 train_loss 0.5195 val_mse 0.0050 val_mse_de 0.1101 (122s)
+AB_nowd_seed3 EPOCH 12 attention projection norms (q, k, v): sab 7.98e+00 7.45e+00 5.58e+00 | pma 1.34e+01 9.62e+00 6.00e+00
+AB_nowd_seed3 ep13 step0/1503 loss 0.5621 0s
+AB_nowd_seed3 ep13 step100/1503 loss 0.5266 7s
+AB_nowd_seed3 ep13 step200/1503 loss 0.4746 15s
+AB_nowd_seed3 ep13 step300/1503 loss 0.5580 22s
+AB_nowd_seed3 ep13 step400/1503 loss 0.4946 30s
+AB_nowd_seed3 ep13 step500/1503 loss 0.5154 37s
+AB_nowd_seed3 ep13 step600/1503 loss 0.4935 45s
+AB_nowd_seed3 ep13 step700/1503 loss 0.5159 52s
+AB_nowd_seed3 ep13 step800/1503 loss 0.5223 59s
+AB_nowd_seed3 ep13 step900/1503 loss 0.5641 67s
+AB_nowd_seed3 ep13 step1000/1503 loss 0.6460 74s
+AB_nowd_seed3 ep13 step1100/1503 loss 0.5138 82s
+AB_nowd_seed3 ep13 step1200/1503 loss 0.5323 89s
+AB_nowd_seed3 ep13 step1300/1503 loss 0.5117 96s
+AB_nowd_seed3 ep13 step1400/1503 loss 0.4907 104s
+AB_nowd_seed3 ep13 step1500/1503 loss 0.5037 111s
+AB_nowd_seed3 EPOCH 13 train_loss 0.5189 val_mse 0.0047 val_mse_de 0.1071 (122s)
+AB_nowd_seed3 EPOCH 13 attention projection norms (q, k, v): sab 7.98e+00 7.45e+00 5.58e+00 | pma 1.34e+01 9.62e+00 6.00e+00
+AB_nowd_seed3 ep14 step0/1503 loss 0.5270 0s
+AB_nowd_seed3 ep14 step100/1503 loss 0.5271 7s
+AB_nowd_seed3 ep14 step200/1503 loss 0.5805 15s
+AB_nowd_seed3 ep14 step300/1503 loss 0.5020 22s
+AB_nowd_seed3 ep14 step400/1503 loss 0.5073 30s
+AB_nowd_seed3 ep14 step500/1503 loss 0.4794 37s
+AB_nowd_seed3 ep14 step600/1503 loss 0.4994 45s
+AB_nowd_seed3 ep14 step700/1503 loss 0.5551 52s
+AB_nowd_seed3 ep14 step800/1503 loss 0.5768 60s
+AB_nowd_seed3 ep14 step900/1503 loss 0.4870 67s
+AB_nowd_seed3 ep14 step1000/1503 loss 0.4944 75s
+AB_nowd_seed3 ep14 step1100/1503 loss 0.5045 82s
+AB_nowd_seed3 ep14 step1200/1503 loss 0.4462 90s
+AB_nowd_seed3 ep14 step1300/1503 loss 0.5968 97s
+AB_nowd_seed3 ep14 step1400/1503 loss 0.5143 105s
+AB_nowd_seed3 ep14 step1500/1503 loss 0.4562 112s
+AB_nowd_seed3 EPOCH 14 train_loss 0.5193 val_mse 0.0046 val_mse_de 0.1057 (125s)
+AB_nowd_seed3 EPOCH 14 attention projection norms (q, k, v): sab 7.98e+00 7.45e+00 5.58e+00 | pma 1.34e+01 9.62e+00 6.00e+00
+AB_nowd_seed3 ep15 step0/1503 loss 0.4760 0s
+AB_nowd_seed3 ep15 step100/1503 loss 0.5579 8s
+AB_nowd_seed3 ep15 step200/1503 loss 0.4845 15s
+AB_nowd_seed3 ep15 step300/1503 loss 0.6084 22s
+AB_nowd_seed3 ep15 step400/1503 loss 0.5350 30s
+AB_nowd_seed3 ep15 step500/1503 loss 0.4780 37s
+AB_nowd_seed3 ep15 step600/1503 loss 0.5744 45s
+AB_nowd_seed3 ep15 step700/1503 loss 0.6092 52s
+AB_nowd_seed3 ep15 step800/1503 loss 0.5433 60s
+AB_nowd_seed3 ep15 step900/1503 loss 0.5135 67s
+AB_nowd_seed3 ep15 step1000/1503 loss 0.5427 74s
+AB_nowd_seed3 ep15 step1100/1503 loss 0.5194 82s
+AB_nowd_seed3 ep15 step1200/1503 loss 0.5049 89s
+AB_nowd_seed3 ep15 step1300/1503 loss 0.5408 97s
+AB_nowd_seed3 ep15 step1400/1503 loss 0.5241 104s
+AB_nowd_seed3 ep15 step1500/1503 loss 0.4502 112s
+AB_nowd_seed3 EPOCH 15 train_loss 0.5196 val_mse 0.0052 val_mse_de 0.1096 (124s)
+AB_nowd_seed3 EPOCH 15 attention projection norms (q, k, v): sab 7.98e+00 7.45e+00 5.58e+00 | pma 1.34e+01 9.62e+00 6.00e+00
+AB_nowd_seed3 ep16 step0/1503 loss 0.5421 0s
+AB_nowd_seed3 ep16 step100/1503 loss 0.5013 8s
+AB_nowd_seed3 ep16 step200/1503 loss 0.4768 15s
+AB_nowd_seed3 ep16 step300/1503 loss 0.4616 22s
+AB_nowd_seed3 ep16 step400/1503 loss 0.5134 30s
+AB_nowd_seed3 ep16 step500/1503 loss 0.5331 37s
+AB_nowd_seed3 ep16 step600/1503 loss 0.5448 45s
+AB_nowd_seed3 ep16 step700/1503 loss 0.4628 52s
+AB_nowd_seed3 ep16 step800/1503 loss 0.5579 60s
+AB_nowd_seed3 ep16 step900/1503 loss 0.4767 67s
+AB_nowd_seed3 ep16 step1000/1503 loss 0.5099 75s
+AB_nowd_seed3 ep16 step1100/1503 loss 0.4917 82s
+AB_nowd_seed3 ep16 step1200/1503 loss 0.5122 90s
+AB_nowd_seed3 ep16 step1300/1503 loss 0.6703 97s
+AB_nowd_seed3 ep16 step1400/1503 loss 0.4151 105s
+AB_nowd_seed3 ep16 step1500/1503 loss 0.5493 112s
+AB_nowd_seed3 EPOCH 16 train_loss 0.5194 val_mse 0.0045 val_mse_de 0.1073 (124s)
+AB_nowd_seed3 EPOCH 16 attention projection norms (q, k, v): sab 7.98e+00 7.45e+00 5.58e+00 | pma 1.34e+01 9.62e+00 6.00e+00
+AB_nowd_seed3 ep17 step0/1503 loss 0.5311 0s
+AB_nowd_seed3 ep17 step100/1503 loss 0.4739 7s
+AB_nowd_seed3 ep17 step200/1503 loss 0.5337 15s
+AB_nowd_seed3 ep17 step300/1503 loss 0.5426 22s
+AB_nowd_seed3 ep17 step400/1503 loss 0.5382 30s
+AB_nowd_seed3 ep17 step500/1503 loss 0.4606 37s
+AB_nowd_seed3 ep17 step600/1503 loss 0.5807 45s
+AB_nowd_seed3 ep17 step700/1503 loss 0.5186 52s
+AB_nowd_seed3 ep17 step800/1503 loss 0.5513 59s
+AB_nowd_seed3 ep17 step900/1503 loss 0.5860 67s
+AB_nowd_seed3 ep17 step1000/1503 loss 0.5402 74s
+AB_nowd_seed3 ep17 step1100/1503 loss 0.4817 82s
+AB_nowd_seed3 ep17 step1200/1503 loss 0.5398 89s
+AB_nowd_seed3 ep17 step1300/1503 loss 0.5561 97s
+AB_nowd_seed3 ep17 step1400/1503 loss 0.5171 104s
+AB_nowd_seed3 ep17 step1500/1503 loss 0.4948 112s
+AB_nowd_seed3 EPOCH 17 train_loss 0.5190 val_mse 0.0046 val_mse_de 0.1064 (123s)
+AB_nowd_seed3 EPOCH 17 attention projection norms (q, k, v): sab 7.98e+00 7.45e+00 5.58e+00 | pma 1.34e+01 9.62e+00 6.00e+00
+AB_nowd_seed3 ep18 step0/1503 loss 0.6739 0s
+AB_nowd_seed3 ep18 step100/1503 loss 0.4884 7s
+AB_nowd_seed3 ep18 step200/1503 loss 0.5593 15s
+AB_nowd_seed3 ep18 step300/1503 loss 0.5412 22s
+AB_nowd_seed3 ep18 step400/1503 loss 0.4721 30s
+AB_nowd_seed3 ep18 step500/1503 loss 0.5679 37s
+AB_nowd_seed3 ep18 step600/1503 loss 0.5371 45s
+AB_nowd_seed3 ep18 step700/1503 loss 0.4487 52s
+AB_nowd_seed3 ep18 step800/1503 loss 0.4316 60s
+AB_nowd_seed3 ep18 step900/1503 loss 0.5192 67s
+AB_nowd_seed3 ep18 step1000/1503 loss 0.4899 75s
+AB_nowd_seed3 ep18 step1100/1503 loss 0.5656 82s
+AB_nowd_seed3 ep18 step1200/1503 loss 0.5507 90s
+AB_nowd_seed3 ep18 step1300/1503 loss 0.5260 97s
+AB_nowd_seed3 ep18 step1400/1503 loss 0.5149 105s
+AB_nowd_seed3 ep18 step1500/1503 loss 0.5562 112s
+AB_nowd_seed3 EPOCH 18 train_loss 0.5197 val_mse 0.0046 val_mse_de 0.1063 (124s)
+AB_nowd_seed3 EPOCH 18 attention projection norms (q, k, v): sab 7.98e+00 7.45e+00 5.58e+00 | pma 1.34e+01 9.62e+00 6.00e+00
+AB_nowd_seed3 ep19 step0/1503 loss 0.5103 0s
+AB_nowd_seed3 ep19 step100/1503 loss 0.6038 7s
+AB_nowd_seed3 ep19 step200/1503 loss 0.4849 15s
+AB_nowd_seed3 ep19 step300/1503 loss 0.5014 22s
+AB_nowd_seed3 ep19 step400/1503 loss 0.4983 30s
+AB_nowd_seed3 ep19 step500/1503 loss 0.5377 37s
+AB_nowd_seed3 ep19 step600/1503 loss 0.5025 45s
+AB_nowd_seed3 ep19 step700/1503 loss 0.4454 52s
+AB_nowd_seed3 ep19 step800/1503 loss 0.5223 60s
+AB_nowd_seed3 ep19 step900/1503 loss 0.4860 67s
+AB_nowd_seed3 ep19 step1000/1503 loss 0.4812 74s
+AB_nowd_seed3 ep19 step1100/1503 loss 0.5285 82s
+AB_nowd_seed3 ep19 step1200/1503 loss 0.5182 89s
+AB_nowd_seed3 ep19 step1300/1503 loss 0.5205 97s
+AB_nowd_seed3 ep19 step1400/1503 loss 0.5782 104s
+AB_nowd_seed3 ep19 step1500/1503 loss 0.5062 112s
+AB_nowd_seed3 EPOCH 19 train_loss 0.5196 val_mse 0.0046 val_mse_de 0.1061 (123s)
+AB_nowd_seed3 EPOCH 19 attention projection norms (q, k, v): sab 7.98e+00 7.45e+00 5.58e+00 | pma 1.34e+01 9.62e+00 6.00e+00
+AB_nowd_seed3 ep20 step0/1503 loss 0.4829 0s
+AB_nowd_seed3 ep20 step100/1503 loss 0.4791 8s
+AB_nowd_seed3 ep20 step200/1503 loss 0.4271 15s
+AB_nowd_seed3 ep20 step300/1503 loss 0.5638 23s
+AB_nowd_seed3 ep20 step400/1503 loss 0.6385 30s
+AB_nowd_seed3 ep20 step500/1503 loss 0.4771 38s
+AB_nowd_seed3 ep20 step600/1503 loss 0.5070 45s
+AB_nowd_seed3 ep20 step700/1503 loss 0.5386 53s
+AB_nowd_seed3 ep20 step800/1503 loss 0.5379 60s
+AB_nowd_seed3 ep20 step900/1503 loss 0.4850 68s
+AB_nowd_seed3 ep20 step1000/1503 loss 0.5893 75s
+AB_nowd_seed3 ep20 step1100/1503 loss 0.4884 83s
+AB_nowd_seed3 ep20 step1200/1503 loss 0.5208 90s
+AB_nowd_seed3 ep20 step1300/1503 loss 0.5985 97s
+AB_nowd_seed3 ep20 step1400/1503 loss 0.5104 105s
+AB_nowd_seed3 ep20 step1500/1503 loss 0.5285 112s
+AB_nowd_seed3 EPOCH 20 train_loss 0.5199 val_mse 0.0049 val_mse_de 0.1075 (124s)
+AB_nowd_seed3 EPOCH 20 attention projection norms (q, k, v): sab 7.98e+00 7.45e+00 5.58e+00 | pma 1.34e+01 9.62e+00 6.00e+00
+             mse_de20  mse_nonadd20  dpearson_de20  dpearson_all
+subgroup                                                        
+combo_seen0    0.4088        0.3476         0.6845        0.4168
+combo_seen1    0.1819        0.1934         0.8253        0.6384
+combo_seen2    0.0759        0.1539         0.9456        0.7738
+DONE AB_nowd_seed3

@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pt
+*.npz
+*.pkl
+*.h5ad
+data/
+embeddings/
+results/
+results_step5/
